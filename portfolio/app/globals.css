@@ -1,0 +1,325 @@
+html {
+  background-color: rgb(24, 24, 24);
+  color: azure;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background-color: rgb(41, 41, 41);
+  max-width: 1200px;
+  box-shadow: 0px 0px 20px 10px;
+}
+
+/* For Navbar */
+.navbar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-image: url(../public/noise.jpeg);
+  height: 50px;
+}
+
+.nav-list {
+  flex-direction: row-reverse;
+  justify-content: space-evenly;
+}
+
+.name {
+  width: 200px;
+}
+
+.nav-list {
+  width: 350px;
+}
+
+.navbar ul {
+  display: flex;
+}
+
+.navbar li {
+  list-style: none;
+  font-family: var(--font-jost), sans-serif;
+}
+
+.navbar a {
+  list-style: none;
+  text-decoration: none;
+  color: azure;
+}
+
+.navbar .name {
+  margin: 0;
+}
+
+/* For intro to myself */
+.main-intro {
+  display: flex;
+  width: 100%;
+  flex-direction: row;
+  justify-content: space-between;
+  padding-top: 40px;
+  padding-bottom: 40px;
+  background-image: url(../public/noise.jpeg);
+}
+
+.main-intro-welcome {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  padding-left: 40px;
+  width: 100%;
+}
+
+.hello-period {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  flex-direction: row;
+}
+
+.main-intro-welcome h1 {
+  font-family: var(--font-jost), sans-serif;
+  display: flex;
+  align-content: center;
+  align-items: center;
+  font-size: 30px;
+  font-weight: 600;
+  height: 64px;
+  margin: 0;
+}
+
+.main-intro-welcome h1 span {
+  color: rgb(255, 123, 0); /* Set the desired color */
+}
+
+.main-intro-welcome h3 {
+  font-family: var(--font-jost), sans-serif;
+  font-size: 30px;
+  font-weight: 600;
+    height: 64px;
+}
+
+.david-line {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  flex-direction: row;
+  align-items: center;
+  transform: translate(-50px);
+
+}
+
+.david-line hr {
+  width: 150px;
+  margin: 0;
+  padding: 0;
+  height: 2px; /* Set the desired thickness */
+  background-color: rgb(255, 123, 0); /* Set the desired color */
+  border: none;
+}
+
+.david-line p {
+  width: 180px;
+  margin: 0;
+  padding: 0;
+  padding-right: 20px;
+}
+
+
+.main-intro-welcome-element-three h2 {
+  font-family: var(--font-bitcount), sans-serif;
+  font-size: 30px;
+}
+
+.main-intro-welcome-element-three {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-weight: 600;
+  height: 64px;
+  margin: 0;
+}
+
+.main-intro-welcome-element-three p {
+  font-size: 30px;
+}
+
+.main-intro-welcome-element-three h2 {
+  font-weight: 300;
+  color: rgb(0, 226, 0);
+}
+
+.main-intro-photo {
+  padding-right: 40px
+}
+
+/* For technologies used for portfolio */
+.skills-to-build-this-portfolio {
+  width: 100%;
+}
+
+.skills-to-build-this-portfolio ul {
+  display: flex;
+  width: 100%;
+  background-color: rgb(34, 34, 34);
+  flex-direction: row;
+  justify-content: space-evenly;
+  margin: 0%;
+  padding: 16px 0px 16px 0px;
+}
+
+.skills-to-build-this-portfolio li {
+  list-style: none;
+  font-family: var(--font-jost), sans-serif;
+}
+
+/* My main focuses */
+.landing-page-about-me {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-content: space-evenly;
+  width: 100%;
+  height: 300px;
+  padding: 40px 0px 40px 0px;
+}
+
+.landing-page-about-me ul {
+  display: flex;
+  flex-direction: column;
+  padding: 0px;
+  margin: 0;
+}
+
+.landing-page-about-me li {
+  list-style: none;
+  padding: 10px 0px 10px 140px;
+}
+
+.types-of-development-container {
+  width: 80%;
+  height: 100%;
+  padding: 0;
+}
+
+.types-of-development {
+  display: flex;
+  height: 100%;
+  justify-content: space-evenly;
+}
+
+.types-of-development li {
+  font-family: var(--font-jost), sans-serif;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.types-of-development span {
+  padding: 5px 10px 5px 10px;
+  border-left: 1px solid rgb(255, 123, 0);
+}
+
+.types-of-development img {
+  width: 30px;
+  height: 30px;
+}
+
+.landing-page-achievements ul {
+  display: flex;
+  flex-direction: row;
+}
+
+.landing-page-achievements-list li {
+  padding: 10px 140px 10px 20px !important;
+  font-family: var(--font-jost), sans-serif;
+}
+
+.landing-page-about-me-description {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.landing-page-about-me-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.landing-page-about-me-container h1, p{
+  padding: 10px 140px 10px 20px;
+  margin: 0;
+  font-family: var(--font-jost), sans-serif;
+}
+
+.landing-page-achievements {
+  display: flex;
+  flex-direction: row;
+  padding: 20px 140px 20px 0px;
+}
+
+.landing-page-achievements li {
+  padding: 0px 30px 0px 30px;
+}
+
+/* Socials */
+
+.projects {
+  display: flex;
+  justify-content: space-evenly;
+  flex-direction: row;
+  align-items: center;
+  padding: 16px 0px 16px 0px;
+  margin: 0;
+}
+
+.landing-page-message-me {
+  display: flex;
+  justify-content: space-evenly;
+  flex-direction: row;
+  align-items: center;
+  padding: 16px 0px 16px 0px;
+  margin: 0;
+  width: 100%;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  padding: 40px;
+  width: 100%;
+}
+
+.contact-form h2 {
+  text-align: center;
+}
+
+.contact-form input, textarea, button {
+  margin: 5px;
+  padding: 10px;
+}
+
+.contact-form textarea {
+  height: 300px;
+}
+
+.contact-form button {
+  width: 150px;
+  display: flex;
+  align-self: center;
+  justify-content: center;
+}
